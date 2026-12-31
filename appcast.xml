@@ -3,14 +3,14 @@
     <channel>
         <title>DiskOUT</title>
         <item>
-            <title>0.6.19</title>
-            <pubDate>Mon, 28 Dec 2026 04:38:44 +0900</pubDate>
+            <title>0.6.20</title>
+            <pubDate>Thu, 31 Dec 2026 23:04:19 +0900</pubDate>
             <link>https://github.com/yooongZa/DiskOUT</link>
-            <sparkle:version>51</sparkle:version>
-            <sparkle:shortVersionString>0.6.19</sparkle:shortVersionString>
+            <sparkle:version>52</sparkle:version>
+            <sparkle:shortVersionString>0.6.20</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/yooongZa/DiskOUT/releases/download/v0.6.19/DiskOUT-0.6.19.dmg" length="17524153" type="application/octet-stream" sparkle:edSignature="4VQx2M4aony0PoNEtuFPZFDHFYsOHrt7SrPmwMvYbZDgdNlyGLrZqMU9Q7VLRu3WIv9g0e3PIzHF+oNImIBxBA=="/>
+            <enclosure url="https://github.com/yooongZa/DiskOUT/releases/download/v0.6.20/DiskOUT-0.6.20.dmg" length="17644107" type="application/octet-stream" sparkle:edSignature="AM9Az4xxLHE9mNY81DPTvA54tCOrYuhzEEcWAoFobF39V/sCGCFW29Sm23Wju0OtSG0soK/VfBJUv2NbdELjBA=="/>
         </item>
     </channel>
 </rss>
